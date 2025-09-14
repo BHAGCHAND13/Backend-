@@ -18,6 +18,6 @@ app.get('/GitHub' , (req , res)=>{
     res.send('<h2>BHAGCHAND13</h2>')
 })
 
-app.listen(process.env.PORT, () => {
+app.listen(port ,  () => {
   console.log(`Example app listening on port ${port}`)
 })
